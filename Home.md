@@ -24,7 +24,7 @@
 <br><br>
 </div>
 
-[![SkyConnect](https://img.shields.io/badge/YouTube-4A4A4A?logo=YouTube&logoColor=FF0000&labelColor=white&color=4A4A4A)](https://youtu.be/x2_BsXx4qHc)  <sup>**- видео о именно этом релизе SkyConnect и подключении его к Home Assistant**</sup>
+[![SkyConnect](https://img.shields.io/badge/YouTube-4A4A4A?logo=YouTube&logoColor=FF0000&labelColor=white&color=4A4A4A)](https://www.youtube.com/watch?v=x2_BsXx4qHc&t)  <sup>**- видео о именно этом релизе SkyConnect и подключении его к Home Assistant**</sup>
 
 Почти сразу появился еще один релиз от другого известного разработчика [Горбунова Дениса](https://t.me/deaxx) он также опубликовал свой проект на [Github](https://github.com/deaxx/SC_v1.0). Основное отличие, это наличие полноценного USB-A разъёма и плата спроектирована под заводской качественный корпус. Плата сделана тоже на базе модуля zigbee E104-BT11.
 
@@ -61,7 +61,7 @@
 сомневаюсь, что кроме меня, найдется еще хоть один человек у кого в Home Assistant для теста было запущено сразу 21 стик SkyConnect
 
 
-[![stickV5](https://img.shields.io/badge/YouTube-4A4A4A?logo=YouTube&logoColor=FF0000&labelColor=white&color=4A4A4A)](https://youtu.be/sv2Clo8HdNs)  <sup>**- видео о моем релизе стика V5 от известного блогера Павла**</sup>
+[![stickV5](https://img.shields.io/badge/YouTube-4A4A4A?logo=YouTube&logoColor=FF0000&labelColor=white&color=4A4A4A)](https://www.youtube.com/watch?v=sv2Clo8HdNs&t)  <sup>**- видео о моем релизе стика V5 от известного блогера Павла**</sup>
 
 
 ## В чем преимущества использования SkyConnect в Home Assistant
