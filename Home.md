@@ -60,10 +60,6 @@
 
 сомневаюсь, что кроме меня, найдется еще хоть один человек у кого в Home Assistant для теста было запущено сразу 21 стик SkyConnect
 
-
-[![stickV5](https://img.shields.io/badge/YouTube-4A4A4A?logo=YouTube&logoColor=FF0000&labelColor=white&color=4A4A4A)](https://www.youtube.com/watch?v=sv2Clo8HdNs&t)  <sup>**- видео о моем релизе стика V5 от известного блогера Павла**</sup>
-
-
 ## В чем преимущества использования SkyConnect в Home Assistant
 
 1. стик автоматически определяется и обновляется средствами Нome Аssistant, прошивка всегда поддерживается в актуальном состоянии.
@@ -103,6 +99,14 @@ Firmware в стике обновляется встроенными средс�
 <img src="https://github.com/DIYZi/EFR32MG21_SC_V5/blob/main/images/V5_FLASH2.gif"/>
 <br>
 </div>
+
+## Видео гайд про это устройство, а также вся техническая документация
+
+[![stickV5](https://img.shields.io/badge/YouTube-4A4A4A?logo=YouTube&logoColor=FF0000&labelColor=white&color=4A4A4A)](https://www.youtube.com/watch?v=sv2Clo8HdNs&t)  <sup>**- подробное видео о моем устройстве от популярного блогера Павла**</sup>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=black&labelColor=white)](https://github.com/DIYZi/EFR32MG21_SC_V5/tree/main/files) <sup>**- Gerber/BOM/Schematic для всех кто желает самостоятельно изготовить этот устройство**</sup>
+
+[![EasyEDA](https://img.shields.io/badge/EasyEDA-white?logo=EasyEDA&logoColor=white&labelColor=1765F6)](https://oshwlab.com/novgorod73/v5-stick-skyconnect) <sup>**- Full open source project on EasyEDA**</sup>
 
 ## Где можно обсудить и купить Zigbee DIY устройства
 
